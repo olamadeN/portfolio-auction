@@ -1,6 +1,5 @@
 .header{
   width: 100%;
-/*   border: 1px solid red; */
   margin-top: 92px;
   height:auto;
 }
@@ -8,10 +7,8 @@
   width: 44.44%;
   text-align: center;
   margin: auto auto;
-/*   border: 1px solid red; */
 }
 .bannerTxt h1{
-/*   border: 1px solid red; */
   margin: auto auto;
   font-size: 48px;
   width: 80%;
@@ -23,7 +20,6 @@
   color: var(--text-secondary);
   font-size: 20px;
   line-height: 32px;
-/*   border: 1px solid red; */
 }
 .bannerBtn{
   margin: auto auto;
