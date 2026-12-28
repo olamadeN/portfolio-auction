@@ -1,4 +1,3 @@
-/* import styles from '../tab/tabs.module.css';; */
 import styles from './auctionReg.module.css';
 const AuctionRegistration = () => {
     return ( 
