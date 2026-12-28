@@ -149,8 +149,6 @@ const Gallery = () => {
     const router = useRouter()
     const handleSearchSubmit = (formData) => {
 
-        console.log(formData);
-
         // API call here
         // validation
         // router.push()
